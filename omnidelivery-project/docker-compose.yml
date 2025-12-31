@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  delivery-service:
+    build: ./delivery-service
+    ports:
+      - "4001:4000"
+
+  status-service:
+    build: ./status-service
+    ports:
+      - "4002:4000"
